@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "663456784689",
+    "firebase_url": "https://student-quiz-b9edf-default-rtdb.firebaseio.com",
+    "project_id": "student-quiz-b9edf",
+    "storage_bucket": "student-quiz-b9edf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663456784689:android:55514d174381663ec2d010",
+        "android_client_info": {
+          "package_name": "com.example.androidfile_upload_to_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIKNARuhn08vJVRsH9NT-lMOavyl_qXk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663456784689:android:e13c3c23b5a09a29c2d010",
+        "android_client_info": {
+          "package_name": "com.example.quiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIKNARuhn08vJVRsH9NT-lMOavyl_qXk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

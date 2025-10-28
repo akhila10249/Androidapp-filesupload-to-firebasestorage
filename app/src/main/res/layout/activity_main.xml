@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/img">
+<RelativeLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <Button
+        android:id="@+id/choosefile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:text="choose file"
+        app:cornerRadius="50dp"
+        android:layout_marginTop="60dp"
+        android:backgroundTint="@color/pink"/>
+
+    <Button
+        android:id="@+id/uploadfile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cornerRadius="50dp"
+        android:text="upload file"
+        android:layout_marginTop="60dp"
+        android:layout_marginStart="180dp"
+        android:backgroundTint="@color/pink"/>
+</RelativeLayout>
+    <EditText
+        android:inputType="textUri"
+        android:id="@+id/filelocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/black"
+        android:layout_marginTop="30dp"
+        android:hint="uploaded file url " />
+
+
+
+
+</LinearLayout>
